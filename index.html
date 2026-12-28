@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Creator OS</title>
+<meta name="claude:search" content="Sign-in screen for a dark, hot-pink operating system that runs a chat team. Pick a role to open its portal: COO, manager, supervisor, trainer, MM/PPV engineer or chatter, plus the invite-link onboarding flow for new chatters. All roles work in one shared system; this demo uses sample data.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#0A0A0B;color:#FFFFFF;font-family:'DM Sans',system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:56px 20px 64px;display:flex;flex-direction:column;gap:26px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Sora,sans-serif;font-weight:800;letter-spacing:.06em}
+.brand em{font-style:normal;font-size:11px;letter-spacing:.08em;color:#0A0A0B;background:#FF2E93;border-radius:6px;padding:3px 7px}
+h1{margin:0;font-family:Sora,sans-serif;font-weight:800;font-size:44px;line-height:1.05}
+p.sub{margin:0;color:#D4D4D8;font-size:17px;max-width:620px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+a.card{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:18px;background:#141416;border:1px solid #26262B;color:#FFFFFF;text-decoration:none;min-height:150px}
+a.card:hover,a.card:focus-visible{border-color:#FF2E93;outline:none}
+a.card b{font-family:Sora,sans-serif;font-size:20px}
+a.card span{color:#A1A1AA;font-size:14px;line-height:1.5}
+a.card em{font-style:normal;color:#FF2E93;font-weight:700;font-size:14px;margin-top:auto}
+a.card.lead{border-color:#5C1440;background:#1A0D15}
+.lbl{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#A1A1AA;margin:0}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:#D4D4D8}
+.flow span{padding:6px 10px;border:1px solid #33333A;border-radius:999px}
+.flow i{font-style:normal;color:#52525B}
+.note{font-size:12px;color:#71717A}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.8 6.1 6.7.7-5 4.5 1.4 6.6L12 17l-5.9 3.4 1.4-6.6-5-4.5 6.7-.7z" fill="#FF2E93"></path></svg>STAR CREATOR <em>OS</em></div>
+<div style="display:flex;flex-direction:column;gap:12px">
+<h1>Sign in to your portal</h1>
+<p class="sub">One system for the whole chat operation. Everyone works on the same chatters, accounts, shifts, sales and payroll. Your role decides what you see and what you can change.</p>
+</div>
+<p class="lbl">Choose your role</p>
+<div class="grid">
+<a class="card lead" href="coo/index.html"><b>COO</b><span>Company overview, teams and managers, creator accounts, commission brackets, payroll release, bonuses over $50, staff shifts, staff and access, audit log.</span><em>Open COO portal →</em></a>
+<a class="card" href="manager/index.html"><b>Chat manager</b><span>Team dashboard, roster and ranking, chatter schedule, approvals, fines and bonuses, onboarding review, invites, payroll, rules, announcements.</span><em>Open manager portal →</em></a>
+<a class="card" href="supervisor/index.html"><b>Shift supervisor</b><span>Live floor, account coverage, help queue, chat spot-checks, fines and bonuses, bounties, handoff notes, end-of-shift report.</span><em>Open supervisor portal →</em></a>
+<a class="card" href="trainer/index.html"><b>Trainer</b><span>Trainees and progress, Chatting Sim practice and grades, courses, coaching on flagged chats, sign-off to go live.</span><em>Open trainer portal →</em></a>
+<a class="card" href="engineer/index.html"><b>MM/PPV engineer</b><span>Mass-message queue by account and audience, MM performance, PPV vault, price ladders, content requests.</span><em>Open MM/PPV portal →</em></a>
+<a class="card" href="portal/index.html"><b>Chatter</b><span>Performance, clock-in, reports, MM Stable, Chatting Sim, stream and profile.</span><em>Open chatter portal →</em></a>
+</div>
+<p class="lbl" style="margin-top:6px">New chatters</p>
+<a class="card" href="onboarding/index.html" style="min-height:0"><b>Onboarding (invite link)</b><span>What a new chatter sees from a manager’s invite link: questions, chat test, ID upload, contract signing.</span><em>Open onboarding →</em></a>
+<div style="display:flex;flex-direction:column;gap:10px">
+<p class="lbl">How it connects</p>
+<div class="flow"><span>Invite link</span><i>→</i><span>Manager approves</span><i>→</i><span>Trainer signs off</span><i>→</i><span>Manager schedules</span><i>→</i><span>Chatter sells</span><i>→</i><span>Supervisor runs the shift</span><i>→</i><span>Manager approves payroll</span><i>→</i><span>COO releases pay</span></div>
+</div>
+<p class="note">Demo with sample data: each portal keeps its own sample numbers until the shared database is connected.</p>
+</main>
+</body>
+</html>
